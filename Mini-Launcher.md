@@ -7,4 +7,6 @@ Open the file and follow the basic steps, when your done you can open VS-Code or
 When you're in the NotePad App, you can save the file and Name it whatever you like, and then after the Naming, you have to add ".ahk" since that is going to trigger the application to work.
 
 # Coding for the Launcher
-Many of the Code is pretty simple.
+The GUI is going to be our Interface of our Launcher.
+For the Always-on-top Window, you will need to add this line of code to the top "Gui, +AlwaysOnTop +ToolWindow +Owner" This shows that it is going to be Always-on-top for everything, even if it is full-screened, which is good for what we are going to use it for!
+For the color of the background for the Window, it is going to be any color you would like, but for now, we will use this line of Code "Gui, Color, White" you can use any color for the background of the Window.
