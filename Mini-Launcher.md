@@ -12,8 +12,9 @@ The GUI is going to be our Interface of our Launcher. Also, the Line Numbers are
 
 For the Always-on-top Window, you will need to add this line of code to the top 
 1. myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")
-2. Gui, Color, 0x000000  ; Black background, will be made transparent
+2. myGui.BlackColor:="Black"
 3. myGui.SetFont("s10", "Segoe UI")
+4. WinSetTransparent(100, myGui.Hwnd)
 
 This shows that it is going to be Always-on-top for everything, even if it is full-screened, which is good for what we are going to use it for!
 This also hides the Title Bar, so it looks sleek.
@@ -24,11 +25,46 @@ For Streaming, if you would like it to be on the Right side, you can put this co
 
 **Position Top-Right**
 
-2. monitorWidth := SysGet(78)
-3. guiWidth := 140
-4. guiHeight := 170
-5. guiX := monitorWidth - guiWidth - 10
-6. guiY := 10
+5. monitorWidth := SysGet(78)
+6. guiWidth := 40
+7. guiHeight := 240
+8. guiX := monitorWidth - guiWidth - 10
+9. guiY := 10
 
 After you have your UI configured, you can add Buttons!
-8. myGui.Add("Button", "x20 y20 w100 h30", "Start Streaming").OnEvent("Click", StartStreaming)
+
+**Buttons**
+
+11. ; Streaming buttons
+11. myGui.Add("Button", "x10 y20 w30 h30", "▶").OnEvent("Click", StartStreaming)
+12. myGui.Add("Button", "x10 y60 w30 h30", "X").OnEvent("Click", StopStreaming)
+
+14. ; Recording buttons
+15. myGui.Add("Button", "x10 y110 w30 h30", "▷").OnEvent("Click", StartRecording)
+16. myGui.Add("Button", "x10 y150 w30 h30", "||").OnEvent("Click", PauseRecording)
+17. myGui.Add("Button", "x10 y190 w30 h30", "X").OnEvent("Click", StopRecording)
+
+18. myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight)
+
+**Functions**
+
+19. StartStreaming(*) {
+20.     ; Start streaming logic
+21. }
+
+23. StopStreaming(*) {
+24.     ; Stop streaming logic
+25. }
+
+27. StartRecording(*) {
+28.     ; Start recording logic
+29. }
+
+31. PauseRecording(*) {
+32.     ; Pause recording logic
+33. }
+
+35. StopRecording(*) {
+36.     ; Stop recording logic
+37. }
+
