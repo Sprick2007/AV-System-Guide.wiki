@@ -14,3 +14,14 @@ For the Always-on-top Window, you will need to add this line of code to the top 
 
 
 For the color of the background for the Window, it is going to be any color you would like, but for now, we will use this line of Code "Gui, Color, White" you can use any color for the background of the Window.
+
+For streamiing if you would like it to be on the Right side you can put this code in to the NotePad
+
+**Position Top-Right**
+
+monitorWidth := SysGet(78)
+guiWidth := 140
+guiHeight := 170
+guiX := monitorWidth - guiWidth - 10
+guiY := 10
+myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight)
