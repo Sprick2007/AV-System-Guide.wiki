@@ -8,6 +8,8 @@ When you're in the NotePad App, you can save the file and Name it whatever you l
 
 # Coding for the Launcher
 The GUI is going to be our Interface of our Launcher.
+
+
 For the Always-on-top Window, you will need to add this line of code to the top "Gui, +AlwaysOnTop +ToolWindow +Owner" This shows that it is going to be Always-on-top for everything, even if it is full-screened, which is good for what we are going to use it for!
 
 
