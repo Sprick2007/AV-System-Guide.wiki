@@ -21,19 +21,13 @@ For streamiing if you would like it to be on the Right side you can put this cod
 
 monitorWidth := SysGet(78)
 
-
 guiWidth := 140
-
 
 guiHeight := 170
 
-
 guiX := monitorWidth - guiWidth - 10
-
 
 guiY := 10
 
-
 myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight)
-
 
