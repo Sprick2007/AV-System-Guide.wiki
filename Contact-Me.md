@@ -18,7 +18,7 @@
 Method | Details
 -- | --
 GitHub Issues | Open an issue for bugs, feature requests, or questions
-Email | sides.sites.0v@icloud.com (replace with your actual contact)
+Email | sides.sites.0v@icloud.com
 
 <blockquote>
 <p>💬 Prefer GitHub Issues for anything related to this repository—it's easier to track and respond!</p>
