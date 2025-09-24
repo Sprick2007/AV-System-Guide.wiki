@@ -71,7 +71,6 @@ After you have your UI configured, you can add Buttons!
 ***
 # Full Code
 
-
 `myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")`
 
 `myGui.BlackColor:="Black"`
@@ -80,3 +79,39 @@ After you have your UI configured, you can add Buttons!
 
 `WinSetTransparent(100, myGui.Hwnd)`
 
+`monitorWidth := SysGet(78)`
+`guiWidth := 50`
+`guiHeight := 240`
+`guiX := monitorWidth - guiWidth - 10`
+`guiY := 10`
+
+`; Streaming buttons`
+`myGui.Add("Button", "x10 y20 w30 h30", "▶").OnEvent("Click", StartStreaming)`
+`myGui.Add("Button", "x10 y60 w30 h30", "X").OnEvent("Click", StopStreaming)`
+
+`; Recording buttons`
+`myGui.Add("Button", "x10 y110 w30 h30", "▷").OnEvent("Click", StartRecording)`
+`myGui.Add("Button", "x10 y150 w30 h30", "||").OnEvent("Click", PauseRecording)`
+`myGui.Add("Button", "x10 y190 w30 h30", "X").OnEvent("Click", StopRecording)`
+
+`myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight)`
+
+`StartStreaming(*) {`
+`    ; Start streaming logic`
+`}`
+
+`StopStreaming(*) {`
+`    ; Stop streaming logic`
+`}`
+
+`StartRecording(*) {`
+`    ; Start recording logic`
+`}`
+
+`PauseRecording(*) {`
+`    ; Pause recording logic`
+`}`
+
+`StopRecording(*) {`
+`    ; Stop recording logic`
+`}`
