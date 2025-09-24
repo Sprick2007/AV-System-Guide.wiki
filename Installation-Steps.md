@@ -178,7 +178,7 @@ AutoHotkey (AHK) is a powerful scripting language for Windows that lets you auto
 ## 🪟 Windows Installation
 
 1. **Download AutoHotkey**  
-   Visit the [[official AutoHotkey website](https://www.autohotkey.com/)](https://www.autohotkey.com/) and click **Download**.
+   Visit the [official AutoHotkey website](https://www.autohotkey.com/) and click **Download**.
 
 2. **Choose Your Version**  
    - **AutoHotkey v2.0** (recommended for new scripts)  
