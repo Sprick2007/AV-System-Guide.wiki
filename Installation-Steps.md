@@ -212,7 +212,7 @@ AutoHotkey (AHK) is a powerful scripting language for Windows that lets you auto
 ## 🧰 Recommended Tools
 
 - **SciTE4AutoHotkey** – Lightweight editor with syntax highlighting  
-  [[Download here](https://www.autohotkey.com/scite4ahk/)](https://www.autohotkey.com/scite4ahk/)
+  [Download here](https://www.autohotkey.com/scite4ahk/)
 
 - **VS Code Extension** – For advanced users using Visual Studio Code  
   Search for “AutoHotkey Plus Plus” in the Extensions Marketplace
@@ -221,10 +221,10 @@ AutoHotkey (AHK) is a powerful scripting language for Windows that lets you auto
 
 ## 📚 Learning Resources
 
-- [[AutoHotkey Documentation](https://www.autohotkey.com/docs/)](https://www.autohotkey.com/docs/)
-- [[AHK Forums](https://www.autohotkey.com/boards/)](https://www.autohotkey.com/boards/)
-- [[AHK Subreddit](https://www.reddit.com/r/AutoHotkey/)](https://www.reddit.com/r/AutoHotkey/)
-- [[YouTube Tutorials](https://www.youtube.com/results?search_query=autohotkey+tutorial)](https://www.youtube.com/results?search_query=autohotkey+tutorial)
+- [AutoHotkey Documentation](https://www.autohotkey.com/docs/)
+- [AHK Forums](https://www.autohotkey.com/boards/)
+- [AHK Subreddit](https://www.reddit.com/r/AutoHotkey/)
+- [YouTube Tutorials](https://www.youtube.com/results?search_query=autohotkey+tutorial)
 
 ---
 
