@@ -68,5 +68,10 @@ After you have your UI configured, you can add Buttons!
 36.     ; Stop recording logic
 37. }
 
-# **Full Code:**
+***
+# Full Code
 
+`myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")
+myGui.BlackColor:="Black"
+myGui.SetFont("s10", "Segoe UI")
+WinSetTransparent(100, myGui.Hwnd)`
