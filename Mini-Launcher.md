@@ -35,45 +35,48 @@ After you have your UI configured, you can add Buttons!
 
 **Buttons**
 
-11. ; Streaming buttons
-11. myGui.Add("Button", "x10 y20 w30 h30", "▶").OnEvent("Click", StartStreaming)
-12. myGui.Add("Button", "x10 y60 w30 h30", "X").OnEvent("Click", StopStreaming)
+11. `; Streaming buttons`
+11. `myGui.Add("Button", "x10 y20 w30 h30", "▶").OnEvent("Click", StartStreaming)`
+12. `myGui.Add("Button", "x10 y60 w30 h30", "X").OnEvent("Click", StopStreaming)`
 
-14. ; Recording buttons
-15. myGui.Add("Button", "x10 y110 w30 h30", "▷").OnEvent("Click", StartRecording)
-16. myGui.Add("Button", "x10 y150 w30 h30", "||").OnEvent("Click", PauseRecording)
-17. myGui.Add("Button", "x10 y190 w30 h30", "X").OnEvent("Click", StopRecording)
+14. `; Recording buttons
+15. `myGui.Add("Button", "x10 y110 w30 h30", "▷").OnEvent("Click", StartRecording)`
+16. `myGui.Add("Button", "x10 y150 w30 h30", "||").OnEvent("Click", PauseRecording)`
+17. `myGui.Add("Button", "x10 y190 w30 h30", "X").OnEvent("Click", StopRecording)`
 
-18. myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight)
+18. `myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight)`
 
 **Functions**
 
-19. StartStreaming(*) {
-20.     ; Start streaming logic
-21. }
+19. `StartStreaming(*) {`
+20. `    ; Start streaming logic`
+21. `}`
 
-23. StopStreaming(*) {
-24.     ; Stop streaming logic
-25. }
+23. `StopStreaming(*) {`
+24. `    ; Stop streaming logic`
+25. `}`
 
-27. StartRecording(*) {
-28.     ; Start recording logic
-29. }
+27. `StartRecording(*) {`
+28. `    ; Start recording logic`
+29. `}`
 
-31. PauseRecording(*) {
-32.     ; Pause recording logic
-33. }
+31. `PauseRecording(*) {`
+32. `    ; Pause recording logic`
+33. `}`
 
-35. StopRecording(*) {
-36.     ; Stop recording logic
-37. }
+35. `StopRecording(*) {`
+36. `    ; Stop recording logic`
+37. `}`
 
 ***
 # Full Code
 
-`
-myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")
-myGui.BlackColor:="Black"
-myGui.SetFont("s10", "Segoe UI")
-WinSetTransparent(100, myGui.Hwnd)
-`
+
+`myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")`
+
+`myGui.BlackColor:="Black"`
+
+`myGui.SetFont("s10", "Segoe UI")`
+
+`WinSetTransparent(100, myGui.Hwnd)`
+
