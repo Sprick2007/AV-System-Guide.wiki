@@ -1,1 +1,1 @@
-Welcome to the AV-System-Guide wiki!
+Welcome to the AV-System-Guide wiki! If there are any issues, please add them to the Issues tab. If you have any questions, please contact me!
