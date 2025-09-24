@@ -1,145 +1,174 @@
-# Mini Luancher For AV Systems
-A Mini Always-on-top Windows Panel for Quick Access items. This is great for Stream when you want to hit "Start Streaming" on the window that you don't want to show the OBS Menu.
 
-**Windows**
-Download the AutoHotKey (AHK) from the [website](https://www.autohotkey.com/) and Click on "Downlaod" From here, I would download both of the Files.
-Open the file and follow the basic steps, when your done you can open VS-Code or NotePad (NotePad would be great for this)
-When you're in the NotePad App, you can save the file and Name it whatever you like, and then after the Naming, you have to add ".ahk" since that is going to trigger the application to work.
+---
 
-# Coding for the Launcher
-The GUI is going to be our Interface of our Launcher. Also, the Line Numbers are showing you what it should look like for the Coding.
+# 🎛️ Mini Launcher for AV Systems
 
+A compact, always-on-top Windows panel for quick access to streaming and recording controls—ideal for live events, church services, or theater productions. This launcher lets you trigger OBS actions without showing the full OBS interface, keeping your workflow clean and distraction-free.
 
-For the Always-on-top Window, you will need to add this line of code to the top 
-1. myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")
-2. myGui.BlackColor:="Black"
-3. myGui.SetFont("s10", "Segoe UI")
-4. WinSetTransparent(100, myGui.Hwnd)
+---
 
-This shows that it is going to be Always-on-top for everything, even if it is full-screened, which is good for what we are going to use it for!
-This also hides the Title Bar, so it looks sleek.
+## 🪟 What It Does
 
-For the color of the background for the Window, it is going to be any color you would like, but for now, we will use this line of Code "Gui, Color, White" you can use any color for the background of the Window.
+- ✅ Always-on-top control panel
+- 🎥 One-click buttons for OBS streaming and recording
+- 🧭 Positioned neatly in the corner of your screen
+- 🖱️ Built with AutoHotkey v2 for lightweight automation
 
-For Streaming, if you would like it to be on the Right side, you can put this code into the NotePad
+---
 
-**Position Top-Right**
+## 🖥️ Setup Instructions (Windows)
 
-5. monitorWidth := SysGet(78)
-6. guiWidth := 40
-7. guiHeight := 240
-8. guiX := monitorWidth - guiWidth - 10
-9. guiY := 10
+### 1. Install AutoHotkey
 
-After you have your UI configured, you can add Buttons!
+- Go to the [[AutoHotkey website](https://www.autohotkey.com/)](https://www.autohotkey.com/)
+- Click **Download**
+- Install **both versions** (v1 and v2) if you're unsure—this launcher uses **v2**
 
-**Buttons**
+### 2. Create Your Script
 
-11. `; Streaming buttons`
-11. `myGui.Add("Button", "x10 y20 w30 h30", "▶").OnEvent("Click", StartStreaming)`
-12. `myGui.Add("Button", "x10 y60 w30 h30", "X").OnEvent("Click", StopStreaming)`
+- Open **Notepad** or **VS Code**
+- Paste the launcher code (see below)
+- Save the file with a `.ahk` extension (e.g., `AVLauncher.ahk`)
+- Double-click the file to run it
 
-14. `; Recording buttons
-15. `myGui.Add("Button", "x10 y110 w30 h30", "▷").OnEvent("Click", StartRecording)`
-16. `myGui.Add("Button", "x10 y150 w30 h30", "||").OnEvent("Click", PauseRecording)`
-17. `myGui.Add("Button", "x10 y190 w30 h30", "X").OnEvent("Click", StopRecording)`
+---
 
-18. `myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight)`
+## 🧩 Launcher Code Breakdown
 
-**Functions**
+### 🪟 GUI Setup
 
-19. `StartStreaming(*) {`
-20. `    ; Start streaming logic`
-21. `}`
+```ahk
+myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")
+myGui.BlackColor := "Black"
+myGui.SetFont("s10", "Segoe UI")
+WinSetTransparent(100, myGui.Hwnd)
+```
 
-23. `StopStreaming(*) {`
-24. `    ; Stop streaming logic`
-25. `}`
+- Always-on-top: stays visible over all windows
+- ToolWindow: removes taskbar icon
+- No caption: hides title bar for a sleek look
+- Transparent: adds subtle overlay effect
 
-27. `StartRecording(*) {`
-28. `    ; Start recording logic`
-29. `}`
+---
 
-31. `PauseRecording(*) {`
-32. `    ; Pause recording logic`
-33. `}`
+### 📐 Positioning (Top-Right Corner)
 
-35. `StopRecording(*) {`
-36. `    ; Stop recording logic`
-37. `}`
+```ahk
+monitorWidth := SysGet(78)
+guiWidth := 50
+guiHeight := 240
+guiX := monitorWidth - guiWidth - 10
+guiY := 10
+```
 
-***
+---
+
+### 🎬 Streaming & Recording Buttons
+
+```ahk
+; Streaming
+myGui.Add("Button", "x10 y20 w30 h30", "▶").OnEvent("Click", StartStreaming)
+myGui.Add("Button", "x10 y60 w30 h30", "X").OnEvent("Click", StopStreaming)
+
+; Recording
+myGui.Add("Button", "x10 y110 w30 h30", "▷").OnEvent("Click", StartRecording)
+myGui.Add("Button", "x10 y150 w30 h30", "||").OnEvent("Click", PauseRecording)
+myGui.Add("Button", "x10 y190 w30 h30", "X").OnEvent("Click", StopRecording)
+
+myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight")
+```
+
+---
+
+### ⚙️ Function Stubs
+
+```ahk
+StartStreaming(*) {
+    ; Add your streaming logic here
+}
+
+StopStreaming(*) {
+    ; Add your stop streaming logic here
+}
+
+StartRecording(*) {
+    ; Add your recording logic here
+}
+
+PauseRecording(*) {
+    ; Add your pause logic here
+}
+
+StopRecording(*) {
+    ; Add your stop recording logic here
+}
+```
+
+> 💡 You can connect these functions to OBS via command-line, WebSocket, or other automation tools.
+
+---
+
+## 🧪 Tips & Customization
+
+- Change button icons or labels to match your workflow
+- Adjust `guiWidth`, `guiHeight`, and positions for different screen setups
+- Add more buttons for scene switching, muting, or overlays
+- Integrate with OBS WebSocket for full remote control
+
+---
+
+## 📚 Resources
+
+- [[AutoHotkey v2 Documentation](https://www.autohotkey.com/docs/v2/)](https://www.autohotkey.com/docs/v2/)
+- [[OBS Studio WebSocket Plugin](https://github.com/obsproject/obs-websocket)](https://github.com/obsproject/obs-websocket)
+- [[OBS Command-Line Options](https://obsproject.com/wiki/Launch-Parameters)](https://obsproject.com/wiki/Launch-Parameters)
+
+---
+
 # Full Code
 
-`myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")`
+```ahk
+myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")
+myGui.BlackColor := "Black"
+myGui.SetFont("s10", "Segoe UI")
+WinSetTransparent(100, myGui.Hwnd)
 
-`myGui.BlackColor:="Black"`
+monitorWidth := SysGet(78)
+guiWidth := 50
+guiHeight := 240
+guiX := monitorWidth - guiWidth - 10
+guiY := 10
 
-`myGui.SetFont("s10", "Segoe UI")`
+; Streaming buttons
+myGui.Add("Button", "x10 y20 w30 h30", "▶").OnEvent("Click", StartStreaming)
+myGui.Add("Button", "x10 y60 w30 h30", "X").OnEvent("Click", StopStreaming)
 
-`WinSetTransparent(100, myGui.Hwnd)`
+; Recording buttons
+myGui.Add("Button", "x10 y110 w30 h30", "▷").OnEvent("Click", StartRecording)
+myGui.Add("Button", "x10 y150 w30 h30", "||").OnEvent("Click", PauseRecording)
+myGui.Add("Button", "x10 y190 w30 h30", "X").OnEvent("Click", StopRecording)
 
-`monitorWidth := SysGet(78)`
+myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight")
 
-`guiWidth := 50`
+StartStreaming(*) {
+    ; Start streaming logic
+}
 
-`guiHeight := 240`
+StopStreaming(*) {
+    ; Stop streaming logic
+}
 
+StartRecording(*) {
+    ; Start recording logic
+}
 
-`guiX := monitorWidth - guiWidth - 10`
+PauseRecording(*) {
+    ; Pause recording logic
+}
 
-`guiY := 10`
+StopRecording(*) {
+    ; Stop recording logic
+}
+```
 
-
-
-`; Streaming buttons`
-
-`myGui.Add("Button", "x10 y20 w30 h30", "▶").OnEvent("Click", StartStreaming)`
-
-`myGui.Add("Button", "x10 y60 w30 h30", "X").OnEvent("Click", StopStreaming)`
-
-
-
-`; Recording buttons`
-
-`myGui.Add("Button", "x10 y110 w30 h30", "▷").OnEvent("Click", StartRecording)`
-
-`myGui.Add("Button", "x10 y150 w30 h30", "||").OnEvent("Click", PauseRecording)`
-
-`myGui.Add("Button", "x10 y190 w30 h30", "X").OnEvent("Click", StopRecording)`
-
-
-
-`myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight)`
-
-
-
-`StartStreaming(*) {`
-
-`    ; Start streaming logic`
-
-`}`
-
-
-`StopStreaming(*) {`
-
-`    ; Stop streaming logic`
-
-`}`
-
-
-`StartRecording(*) {`
-
-`    ; Start recording logic`
-
-`}`
-
-`PauseRecording(*) {`
-
-`    ; Pause recording logic`
-
-`}`
-
-`StopRecording(*) {`
-`    ; Stop recording logic`
-`}`
+---
