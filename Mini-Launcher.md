@@ -71,7 +71,9 @@ After you have your UI configured, you can add Buttons!
 ***
 # Full Code
 
-`myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")
+`
+myGui := Gui("+AlwaysOnTop +ToolWindow -Caption +Owner")
 myGui.BlackColor:="Black"
 myGui.SetFont("s10", "Segoe UI")
-WinSetTransparent(100, myGui.Hwnd)`
+WinSetTransparent(100, myGui.Hwnd)
+`
