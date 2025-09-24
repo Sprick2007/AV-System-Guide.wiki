@@ -20,7 +20,7 @@ A compact, always-on-top Windows panel for quick access to streaming and recordi
 
 ### 1. Install AutoHotkey
 
-- Go to the [[AutoHotkey website](https://www.autohotkey.com/)](https://www.autohotkey.com/)
+- Go to the [AutoHotkey website](https://www.autohotkey.com/)
 - Click **Download**
 - Install **both versions** (v1 and v2) if you're unsure—this launcher uses **v2**
 
@@ -119,9 +119,9 @@ StopRecording(*) {
 
 ## 📚 Resources
 
-- [[AutoHotkey v2 Documentation](https://www.autohotkey.com/docs/v2/)](https://www.autohotkey.com/docs/v2/)
-- [[OBS Studio WebSocket Plugin](https://github.com/obsproject/obs-websocket)](https://github.com/obsproject/obs-websocket)
-- [[OBS Command-Line Options](https://obsproject.com/wiki/Launch-Parameters)](https://obsproject.com/wiki/Launch-Parameters)
+- [AutoHotkey v2 Documentation](https://www.autohotkey.com/docs/v2/)
+- [OBS Studio WebSocket Plugin](https://github.com/obsproject/obs-websocket)
+- [OBS Command-Line Options](https://obsproject.com/wiki/Launch-Parameters)
 
 ---
 
