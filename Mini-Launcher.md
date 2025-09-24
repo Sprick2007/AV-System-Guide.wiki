@@ -67,3 +67,6 @@ After you have your UI configured, you can add Buttons!
 35. StopRecording(*) {
 36.     ; Stop recording logic
 37. }
+
+# **Full Code:**
+
