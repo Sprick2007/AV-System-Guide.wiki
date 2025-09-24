@@ -92,7 +92,7 @@ Having trouble with OBS Studio? This page lists common issues and how to fix the
   Go to **Help > Log Files > View Current Log** to diagnose deeper issues.
 
 - **OBS Analyzer**  
-  Upload your log to [[OBS Log Analyzer](https://obsproject.com/tools/analyzer)](https://obsproject.com/tools/analyzer) for automated feedback.
+  Upload your log to [OBS Log Analyzer](https://obsproject.com/tools/analyzer) for automated feedback.
 
 ---
 
@@ -105,16 +105,16 @@ Having trouble with OBS Studio? This page lists common issues and how to fix the
   Ensure your GPU, audio, and camera drivers are up to date.
 
 - **Reinstall OBS**  
-  Uninstall and reinstall the latest version from [[obsproject.com](https://obsproject.com/)](https://obsproject.com/).
+  Uninstall and reinstall the latest version from [obsproject.com](https://obsproject.com/).
 
 ---
 
 ## 📚 Helpful Links
 
-- [[OBS Studio Wiki](https://obsproject.com/wiki/)](https://obsproject.com/wiki/)
-- [[OBS Forums](https://obsproject.com/forum/)](https://obsproject.com/forum/)
-- [[OBS Discord](https://discord.gg/obsproject)](https://discord.gg/obsproject)
-- [[YouTube Troubleshooting Tutorials](https://www.youtube.com/results?search_query=obs+troubleshooting)](https://www.youtube.com/results?search_query=obs+troubleshooting)
+- [OBS Studio Wiki](https://obsproject.com/wiki/)
+- [OBS Forums](https://obsproject.com/forum/)
+- [OBS Discord](https://discord.gg/obsproject)
+- [YouTube Troubleshooting Tutorials](https://www.youtube.com/results?search_query=obs+troubleshooting)
 
 ---
 
@@ -254,10 +254,10 @@ Running into issues with your AutoHotkey scripts? This guide covers common probl
 
 ## 📚 Helpful Links
 
-- [[AutoHotkey Documentation (v1)](https://www.autohotkey.com/docs/)](https://www.autohotkey.com/docs/)
-- [[AutoHotkey Documentation (v2)](https://www.autohotkey.com/docs/v2/)](https://www.autohotkey.com/docs/v2/)
-- [[AHK Forums](https://www.autohotkey.com/boards/)](https://www.autohotkey.com/boards/)
-- [[AHK Discord](https://discord.gg/autohotkey)](https://discord.gg/autohotkey)
-- [[YouTube Troubleshooting Tutorials](https://www.youtube.com/results?search_query=autohotkey+troubleshooting)](https://www.youtube.com/results?search_query=autohotkey+troubleshooting)
+- [AutoHotkey Documentation (v1)](https://www.autohotkey.com/docs/)
+- [AutoHotkey Documentation (v2)](https://www.autohotkey.com/docs/v2/)
+- [AHK Forums](https://www.autohotkey.com/boards/)
+- [AHK Discord](https://discord.gg/autohotkey)
+- [YouTube Troubleshooting Tutorials](https://www.youtube.com/results?search_query=autohotkey+troubleshooting)
 
 ---
