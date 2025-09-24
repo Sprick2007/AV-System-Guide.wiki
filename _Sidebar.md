@@ -1,11 +1,9 @@
 # 📖 AV System Guide
 
 - [🏠 Home](Home)
-- [🖥️ Mini Launcher](Mini-Launcher)
 - [🎥 OBS Setup Guide](OBS-Setup-Guide)
+- [🖥️ Mini Launcher](Mini-Launcher)
 - [🛠️ Installation Steps](Installation-Steps)
-- [📋 Printable Volunteer Guide](Printable-Guide)
-- [📡 Remote Dashboard Setup](Remote-Dashboard)
-- [🔐 Password Protection & Access](Access-Control)
 - [💡 Troubleshooting Tips](Troubleshooting)
+- [📋 Printable Volunteer Guide](Printable-Guide)
 - [📬 Contact Me](Contact-Me)
