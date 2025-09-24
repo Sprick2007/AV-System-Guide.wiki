@@ -5,5 +5,5 @@
 - [🖥️ Mini Launcher](Mini-Launcher)
 - [🛠️ Installation Steps](Installation-Steps)
 - [💡 Troubleshooting Tips](Troubleshooting)
-- [📋 Printable Volunteer Guide](Printable-Guide)
+- [📋 Printable Guides](Printable-Guide)
 - [📬 Contact Me](Contact-Me)
