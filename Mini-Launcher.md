@@ -148,7 +148,7 @@ myGui.Add("Button", "x10 y110 w30 h30", "▷").OnEvent("Click", StartRecording)
 myGui.Add("Button", "x10 y150 w30 h30", "||").OnEvent("Click", PauseRecording)
 myGui.Add("Button", "x10 y190 w30 h30", "X").OnEvent("Click", StopRecording)
 
-myGui.Show("x" guiX " y" guiY " w" guiWidth " h" guiHeight")
+myGui.Show("x" . guiX . " y" . guiY . " w" . guiWidth . " h" . guiHeight)
 
 StartStreaming(*) {
     ; Start streaming logic
