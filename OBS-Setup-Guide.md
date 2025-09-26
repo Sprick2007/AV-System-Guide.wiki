@@ -61,3 +61,11 @@ Follow this [Gif](https://drive.google.com/file/d/1g2uDf8eLBMSxD0qOdDn-hdTxms4-m
 Extract or Move Files [advanced-scene-switcher-1.29.3-macos-universal.pkg](https://drive.google.com/file/d/1VbjCBmJZLBTaX_uvNRlrAsm9uFNOPU27/view?usp=sharing) and place it anywhere. (I think)
 Click the '+' icon on the lower left of the pop-up and then you can name it anything;
 Follow this [Gif](https://drive.google.com/file/d/1g2uDf8eLBMSxD0qOdDn-hdTxms4-mVw_/view?usp=sharing) for more visual.
+
+# Websocket Setup
+
+**Windows**
+Go to "Tools > Webscoket Server Settings"
+When your in the Websocket Server Settings you can Click on "Enable Webscoket Server"
+Then you can Hit "Apply" than "OK"
+Then you have the Websocket set up!
