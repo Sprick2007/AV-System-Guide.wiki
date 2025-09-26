@@ -81,3 +81,137 @@ Run <code>obs</code> from your terminal or find it in your application launcher.
 </ul>
 
 ---
+
+## ⚙️ AutoHotkey Installation Guide
+
+This guide walks you through installing AutoHotkey (AHK), a powerful scripting language for Windows automation. Whether you're building launchers, hotkeys, or GUI tools for your team, this setup ensures a smooth start.
+
+---
+
+### 🧭 Table of Contents
+
+- [[System Requirements](https://github.com/Sprick2007/AV-System-Guide/wiki/Installation-Steps/_edit#system-requirements)](#system-requirements)
+- [[Download & Install](https://github.com/Sprick2007/AV-System-Guide/wiki/Installation-Steps/_edit#download--install)](#download--install)
+- [[Verify Installation](https://github.com/Sprick2007/AV-System-Guide/wiki/Installation-Steps/_edit#verify-installation)](#verify-installation)
+- [[Create Your First Script](https://github.com/Sprick2007/AV-System-Guide/wiki/Installation-Steps/_edit#create-your-first-script)](#create-your-first-script)
+- [[Optional: Install SciTE4AutoHotkey Editor](https://github.com/Sprick2007/AV-System-Guide/wiki/Installation-Steps/_edit#optional-install-scite4autohotkey-editor)](#optional-install-scite4autohotkey-editor)
+- [[Troubleshooting](https://github.com/Sprick2007/AV-System-Guide/wiki/Installation-Steps/_edit#troubleshooting)](#troubleshooting)
+
+---
+
+### 🖥️ System Requirements
+
+| Component       | Requirement                        |
+|----------------|------------------------------------|
+| OS             | Windows 7, 8, 10, or 11             |
+| Architecture   | 32-bit or 64-bit supported          |
+| Admin Rights   | Optional, but helpful for setup     |
+| Internet       | Required for download               |
+
+---
+
+### 📥 Download & Install
+
+#### 1. **Visit the Official Site**
+- Go to [https://www.autohotkey.com/](https://www.autohotkey.com)
+
+#### 2. **Choose the Version**
+- Click **Download AutoHotkey v2.0+** (recommended for new scripts)
+- For legacy scripts, choose **v1.1** instead
+
+#### 3. **Run the Installer**
+- Double-click the downloaded `.exe` file
+- Choose **Express Installation** (recommended)
+- Wait for confirmation message
+
+---
+
+### ✅ Verify Installation
+
+1. Press `Win + R`, type `cmd`, and hit Enter  
+2. In the Command Prompt, type:
+
+   ```
+   autohotkey
+   ```
+
+3. If installed correctly, you’ll see version info or a help message
+
+---
+
+### 🧠 Optional: Install SciTE4AutoHotkey Editor
+
+For syntax highlighting and debugging:
+
+1. Visit [https://www.autohotkey.com/scite](https://www.autohotkey.com/scite)
+2. Download and install SciTE4AutoHotkey
+3. Associate `.ahk` files with SciTE for easier editing
+
+---
+
+## ⚙️ ProPresenter Installation Guide
+
+This guide walks you through installing ProPresenter on Windows or macOS, activating your license, and preparing your system for reliable live use.
+
+---
+
+### 🧰 System Requirements
+
+Before installing, make sure your computer meets these minimum specs:
+
+| Component       | Minimum Requirement                  | Recommended for Live Use           |
+|----------------|--------------------------------------|------------------------------------|
+| OS             | Windows 10+ / macOS 11+              | Windows 11 / macOS 13+             |
+| CPU            | Intel i5 or Apple M1                 | Intel i7/i9 or Apple M2/M3         |
+| RAM            | 8 GB                                 | 16–32 GB                           |
+| GPU            | Integrated graphics                  | Dedicated GPU (NVIDIA/AMD)         |
+| Storage        | 10 GB free space                     | SSD with 100+ GB for media         |
+| Internet       | Required for activation & updates    | Wired Ethernet recommended         |
+
+---
+
+### 🖥️ Step-by-Step Installation
+
+#### 1. **Download ProPresenter**
+- Visit [[renewedvision.com/propresenter](https://renewedvision.com/propresenter)](https://renewedvision.com/propresenter)
+- Choose your platform: Windows or macOS
+- Click **Download**
+
+#### 2. **Install the Software**
+- **Windows**: Run the `.exe` installer and follow prompts
+- **macOS**: Open the `.dmg` file and drag ProPresenter to Applications
+
+#### 3. **Launch ProPresenter**
+- Open the app from your Start Menu or Applications folder
+- Allow permissions if prompted (camera, microphone, network)
+
+#### 4. **Sign In or Activate License**
+- Click **Login** and enter your Renewed Vision account
+- If you have a license key, enter it under **License > Register**
+- For trial mode, click **Continue Without License**
+
+#### 5. **Configure Initial Settings**
+- Choose your output screens (Main, Stage Display)
+- Set up your media folders and libraries
+- Enable auto-save and backups under **Preferences > General**
+
+---
+
+### 🔐 Licensing Tips
+
+- Licenses are per machine, not per user
+- You can deactivate and transfer licenses via your Renewed Vision account
+- For shared setups, use a dedicated account and password manager
+
+---
+
+### 🧪 Post-Install Checklist
+
+✅ Test media playback (videos, images, audio)  
+✅ Confirm output routing (screens/projectors)  
+✅ Check stage display layout  
+✅ Run a sample playlist with transitions  
+✅ Connect remote app (optional)  
+✅ Save a backup of your first show file  
+
+---
