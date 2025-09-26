@@ -133,7 +133,6 @@ File extension is incorrect | Ensure file ends in .ahk | Same as v1
 No default app for .ahk | Right-click → Open with AutoHotkey | Same as v1
 Antivirus blocking script | Whitelist AutoHotkey in your antivirus settings | Same as v1
 
-
 <hr />
 <h2>📚 Helpful Links</h2>
 <ul>
@@ -144,10 +143,7 @@ Antivirus blocking script | Whitelist AutoHotkey in your antivirus settings | Sa
 <li><a href="https://www.youtube.com/results?search_query=autohotkey+troubleshooting">YouTube Troubleshooting Tutorials</a></li>
 </ul>
 <hr />
-<p>Let me know if you want to add printable cheat sheets, visuals for error popups, or integrate script diagnostics into your AV launcher. I can also help you scaffold a wiki page for your onboarding guide or GUI toolkit!</p>
-<!--EndFragment --></BODY></HTML>Absolutely, Michael! Here's a GitHub Wiki-style troubleshooting guide for AutoHotkey, covering both v1 and v2. It’s structured for clarity, with side-by-side comparisons where needed, and designed to help volunteers or teammates quickly resolve common issues.
 
----
 
 # 🛠️ AutoHotkey Troubleshooting Guide (v1 & v2)
 
@@ -259,5 +255,84 @@ Running into issues with your AutoHotkey scripts? This guide covers common probl
 - [AHK Forums](https://www.autohotkey.com/boards/)
 - [AHK Discord](https://discord.gg/autohotkey)
 - [YouTube Troubleshooting Tutorials](https://www.youtube.com/results?search_query=autohotkey+troubleshooting)
+
+---
+
+## 🛠️ ProPresenter Troubleshooting Guide
+
+This guide covers common issues in ProPresenter and how to resolve them quickly. Use it during live services, theater productions, school events, or any AV setup where reliability matters.
+
+---
+
+### ⚡ Quick Checklist Before You Panic
+
+✅ Is ProPresenter running and unlocked?  
+✅ Are your outputs routed correctly?  
+✅ Is your media preloaded and visible in the playlist?  
+✅ Are you on the correct slide or cue?  
+✅ Is your internet or network stable (for remote control or cloud sync)?
+
+---
+
+### 🎥 Output Issues
+
+| Problem                            | Solution                                                                 |
+|------------------------------------|--------------------------------------------------------------------------|
+| No display on projector/screens    | Check **Screens > Configure Screens** and confirm routing                |
+| Output shows black screen          | Ensure the correct layer is active (slide/media) and media is not muted |
+| Stage Display not working          | Verify Stage Display routing and layout settings                         |
+| Wrong screen showing content       | Drag screen assignments to correct monitors in **Display Settings**      |
+
+---
+
+### 🎬 Media Playback Problems
+
+| Problem                            | Solution                                                                 |
+|------------------------------------|--------------------------------------------------------------------------|
+| Video won’t play                   | Check file format (MP4 recommended), preload media, or re-import         |
+| Audio missing                      | Confirm audio routing in **Preferences > Audio**                         |
+| Video stutters or lags            | Use SSD storage, preload media, and avoid background apps                |
+| Looping not working                | Set “Go to Next Timer” or enable loop in Media Bin                       |
+
+---
+
+### 🎤 Slide & Cue Issues
+
+| Problem                            | Solution                                                                 |
+|------------------------------------|--------------------------------------------------------------------------|
+| Wrong slide triggered              | Check cue labels and slide order                                         |
+| Slide transitions glitchy         | Reduce transition effects or update GPU drivers                          |
+| Slide won’t advance                | Confirm cue is active and not blocked by media or timers                 |
+| Text missing or cut off           | Resize text box or check font compatibility                              |
+
+---
+
+### 🌐 Remote & Network Problems
+
+| Problem                            | Solution                                                                 |
+|------------------------------------|--------------------------------------------------------------------------|
+| Remote app won’t connect           | Confirm IP address, firewall settings, and WebSocket is enabled          |
+| Network delay or lag               | Use wired Ethernet for critical devices                                  |
+| Web control not responding         | Restart ProPresenter and check port settings                             |
+
+---
+
+### 🔐 Licensing & Login Issues
+
+| Problem                            | Solution                                                                 |
+|------------------------------------|--------------------------------------------------------------------------|
+| License not recognized             | Re-login to Renewed Vision account or deactivate/reactivate              |
+| Trial mode unexpectedly active     | Check license status under **License > Register**                        |
+| Multiple users conflicting         | Use a shared account or password manager for consistency                 |
+
+---
+
+### 🧼 General Fixes & Maintenance
+
+- Restart ProPresenter and your computer
+- Update to the latest version
+- Clear media cache under **Preferences > General**
+- Backup and restore presentations if corrupted
+- Use **Safe Mode** to disable outputs temporarily
 
 ---
