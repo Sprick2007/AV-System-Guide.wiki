@@ -33,6 +33,17 @@ A compact, always-on-top Windows panel for quick access to streaming and recordi
 
 ---
 
+## Websocket Setup
+
+```js
+const OBSWebSocket = require('obs-websocket-js');
+const obs = new OBSWebSocket();
+
+obs.connect('ws://localhost:4455', 'your_password').then(() => {
+  console.log('Connected to OBS');
+});
+```
+
 ## 🧩 Launcher Code Breakdown
 
 ### 🪟 GUI Setup
