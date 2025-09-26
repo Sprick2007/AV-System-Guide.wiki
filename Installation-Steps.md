@@ -173,7 +173,7 @@ Before installing, make sure your computer meets these minimum specs:
 ### 🖥️ Step-by-Step Installation
 
 #### 1. **Download ProPresenter**
-- Visit [[renewedvision.com/propresenter](https://renewedvision.com/propresenter)](https://renewedvision.com/propresenter)
+- Visit [[renewedvision.com/propresenter](https://renewedvision.com/propresenter)
 - Choose your platform: Windows or macOS
 - Click **Download**
 
