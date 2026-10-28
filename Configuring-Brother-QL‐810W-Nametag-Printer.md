@@ -1,1 +1,2 @@
-How to Configure a Brother QL-810W Printer
+## How to Configure a Brother QL-810W Printer
+----
